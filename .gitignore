@@ -1,0 +1,5 @@
+# Raw data: downloaded automatically by the notebook
+data/*.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
